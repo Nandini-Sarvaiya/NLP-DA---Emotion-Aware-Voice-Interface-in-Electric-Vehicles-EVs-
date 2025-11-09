@@ -1,0 +1,12 @@
+numpy
+scipy
+librosa
+soundfile
+scikit-learn
+pandas
+matplotlib
+tensorflow>=2.10
+joblib
+tqdm
+sounddevice
+tk
