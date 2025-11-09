@@ -10,3 +10,5 @@ joblib
 tqdm
 sounddevice
 tk
+seaborn
+wavio
